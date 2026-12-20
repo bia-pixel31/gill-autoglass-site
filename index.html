@@ -34,6 +34,12 @@
   <!-- Fonts: Fraunces (display) · Instrument Sans (body) · Hanken Grotesk (accents/subheads) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Preload the above-the-fold Latin webfonts (hero heading + body) so they
+       arrive before first paint, avoiding the font-swap reflow (CLS). These are
+       resource hints only: if a hashed URL ever changes the preload is simply
+       ignored and the font still loads via the stylesheet below. -->
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/fraunces/v40/6NU78FyLNQOQZAnv9bYEvDiIdE9Ea92uemAk_WBq8U_9v0c2Wa0KxC9TeA.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/instrumentsans/v4/pxiTypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr0SZe1Q.woff2">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@500;600;700&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/styles.css">
@@ -77,7 +83,12 @@
     ],
     "areaServed": "Saskatoon and surrounding areas, Saskatchewan",
     "priceRange": "$$",
-    "knowsAbout": ["Windshield replacement","Auto glass","ADAS calibration","SGI glass claims","Stone chip repair"]
+    "knowsAbout": ["Windshield replacement","Auto glass","ADAS calibration","SGI glass claims","Stone chip repair"],
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=61591856556349",
+      "https://www.instagram.com/gill_autoglass/",
+      "https://share.google/PiUqJ9A77EirJnChJ"
+    ]
   }
   </script>
 
@@ -947,9 +958,10 @@
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.3.8-4.6 4.3 1.2 6.1L12 16.9l-5.6 2.9 1.2-6.1L3 9.4l6.3-.8z"/></svg>
           Google Reviews
         </a>
-        <!-- TODO: replace # with real Instagram / X profile URLs. -->
-        <a href="#" aria-disabled="true">Instagram <span class="footer-soon">(coming soon)</span></a>
-        <a href="#" aria-disabled="true">X <span class="footer-soon">(coming soon)</span></a>
+        <a href="https://www.instagram.com/gill_autoglass/" data-link="instagram" target="_blank" rel="noopener noreferrer" aria-label="Gill Auto Glass on Instagram" class="footer-social-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r="0.9"/></svg>
+          Instagram
+        </a>
       </div>
     </div>
     <div class="container footer-bottom">

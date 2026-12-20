@@ -46,9 +46,7 @@ const CONFIG = {
   responsePromise: "Free quotes same-day or as soon as possible. Call or text anytime for a time estimate.",
   googleReviewUrl: "https://share.google/PiUqJ9A77EirJnChJ",
   facebookUrl: "https://www.facebook.com/profile.php?id=61591856556349",
-  // TODO: replace # with real Instagram / X profile URLs.
-  instagramUrl: "#",
-  xUrl: "#"
+  instagramUrl: "https://www.instagram.com/gill_autoglass/"
 };
 
 (function () {
@@ -65,7 +63,7 @@ const CONFIG = {
   $$('a[href^="sms:"]').forEach((a) => { a.href = "sms:" + CONFIG.phoneE164; });
   $$('a[href^="mailto:"]').forEach((a) => { a.href = "mailto:" + CONFIG.email; });
   // External links carried in CONFIG (maps, Google reviews, socials)
-  const linkMap = { maps: CONFIG.mapsUrl, reviews: CONFIG.googleReviewUrl, facebook: CONFIG.facebookUrl };
+  const linkMap = { maps: CONFIG.mapsUrl, reviews: CONFIG.googleReviewUrl, facebook: CONFIG.facebookUrl, instagram: CONFIG.instagramUrl };
   $$("[data-link]").forEach((a) => {
     const url = linkMap[a.dataset.link];
     if (url) a.href = url;

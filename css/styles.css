@@ -105,6 +105,15 @@ ul, ol { margin: 0 0 1em; padding-left: 1.2em; }
 a { color: var(--green-800); text-underline-offset: 3px; }
 a:hover { color: var(--green-600); }
 
+/* Links inside running text are underlined so they are distinguishable by more
+   than colour (WCAG 1.4.1). Buttons, nav, footer-nav and chip links keep their
+   own styling and are excluded. */
+.section p a:not(.btn),
+.section li a:not(.btn),
+.faq-body a,
+.resource-body a,
+.footer-contact p a { text-decoration: underline; }
+
 button { font: inherit; cursor: pointer; }
 
 /* Focus states, visible everywhere, on light and dark */
