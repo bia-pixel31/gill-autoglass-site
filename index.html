@@ -20,11 +20,16 @@
   <meta name="description" content="SGI-accredited auto glass specialists in Saskatoon. Mobile windshield replacement, we come to you. In-house ADAS calibration, stone chip repair, free quotes same-day. Call or text 306-914-8760.">
   <link rel="canonical" href="https://gillautoglassyxe.ca/">
 
+  <!-- Favicon (navy logo; replace with a dedicated favicon/SVG when available) -->
+  <link rel="icon" href="assets/photos/gill-logo-navy.png">
+  <link rel="apple-touch-icon" href="assets/photos/gill-logo-navy.png">
+
   <!-- Open Graph -->
   <meta property="og:title" content="Gill Auto Glass: SGI-Accredited Windshield &amp; Auto Glass, Saskatoon">
   <meta property="og:description" content="Mobile windshield replacement across Saskatoon &amp; area. In-house ADAS calibration. SGI glass claims handled directly. Free quotes. Call or text 306-914-8760.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gillautoglassyxe.ca/">
+  <meta property="og:image" content="https://gillautoglassyxe.ca/assets/photos/gill-logo-navy.png">
 
   <!-- Fonts: Fraunces (display) · Instrument Sans (body) · Hanken Grotesk (accents/subheads) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,9 +55,10 @@
     "email": "gillautoglassyxe@gmail.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "418C 47th Street E",
+      "streetAddress": "502A 47th St E",
       "addressLocality": "Saskatoon",
       "addressRegion": "SK",
+      "postalCode": "S7K 4L3",
       "addressCountry": "CA"
     },
     "openingHoursSpecification": [
@@ -134,9 +140,9 @@
        ============================================================ -->
   <header class="site-nav" id="siteNav">
     <div class="nav-inner">
-      <!-- TODO: replace wordmark with owner's vector logo when available. -->
-      <a href="#home" class="wordmark" aria-label="Gill Auto Glass home">
-        GILL AUTO <span class="wordmark-accent">GLASS</span>
+      <a href="#home" class="brand" aria-label="Gill Auto Glass home">
+        <img class="site-logo" src="assets/photos/gill-logo-transparent.png" alt="Gill Auto Glass" width="74" height="44">
+        <span class="wordmark brand-fallback" aria-hidden="true">GILL AUTO <span class="wordmark-accent">GLASS</span></span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
@@ -866,7 +872,7 @@
             <p class="contact-line">
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
               <span>
-                418C 47th Street E, Saskatoon SK.
+                502A 47th St E, Saskatoon, SK S7K 4L3.
                 <a href="https://maps.app.goo.gl/jPs7yCjwYFLKRCR47" data-link="maps" target="_blank" rel="noopener">Open in Maps</a>
               </span>
             </p>
@@ -882,10 +888,10 @@
         </div>
         <div class="split-visual reveal">
           <figure class="contact-photo">
-            <img src="assets/photos/workshop-entrance.jpg"
-                 alt="Customer entrance at 418C 47th Street E, Saskatoon. Look for the 418-C door"
-                 loading="lazy" width="1148" height="2040">
-            <figcaption>The customer entrance on 47th Street E</figcaption>
+            <img src="assets/photos/entrance.jpg"
+                 alt="Gill Auto Glass entrance at 502A 47th St E, Saskatoon, with the Gill Auto Glass sign above the door"
+                 loading="lazy" width="1920" height="1080">
+            <figcaption>The customer entrance on 47th St E</figcaption>
           </figure>
           <div class="contact-cta-card">
             <h3>Fastest way to a number</h3>
@@ -906,8 +912,10 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <!-- TODO: replace wordmark with owner's vector logo when available. -->
-        <p class="wordmark wordmark-footer">GILL AUTO <span class="wordmark-accent">GLASS</span></p>
+        <a href="#home" class="brand brand--footer" aria-label="Gill Auto Glass home">
+          <img class="site-logo site-logo--footer" src="assets/photos/gill-logo-transparent.png" alt="Gill Auto Glass" width="94" height="56">
+          <span class="wordmark wordmark-footer brand-fallback" aria-hidden="true">GILL AUTO <span class="wordmark-accent">GLASS</span></span>
+        </a>
         <p class="footer-legal-name">Gill Auto Glass Ltd.</p>
         <p>SGI-accredited auto glass specialists.<br>Saskatoon &amp; surrounding areas.</p>
       </div>
@@ -926,7 +934,7 @@
         <h3>Reach Us</h3>
         <p><a href="tel:+13069148760">306-914-8760</a> (call or text)</p>
         <p><a href="mailto:gillautoglassyxe@gmail.com">gillautoglassyxe@gmail.com</a></p>
-        <p>418C 47th Street E, Saskatoon SK</p>
+        <p>502A 47th St E, Saskatoon, SK S7K 4L3</p>
         <div class="footer-hours" data-hours><!-- hours injected from CONFIG.hours --></div>
       </div>
       <div class="footer-social">
@@ -1004,6 +1012,7 @@
        Three.js is deferred: it only loads after first paint (see main.js). -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/logo-fallback.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>

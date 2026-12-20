@@ -22,7 +22,7 @@ const CONFIG = {
   phoneDisplay: "306-914-8760",
   phoneE164: "+13069148760",          // used for tel: and sms: links
   email: "gillautoglassyxe@gmail.com",
-  address: "418C 47th Street E, Saskatoon SK",
+  address: "502A 47th St E, Saskatoon, SK S7K 4L3",
   // HOURS live here and ONLY here. Every visible mention, the chatbot, and the
   // LocalBusiness schema are generated from this on page load. Edit here only.
   hours: {

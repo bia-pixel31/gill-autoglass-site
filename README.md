@@ -96,8 +96,11 @@ Owner-supplied photos, renamed to web-safe names. Currently wired into the site:
 
 | File | Used where |
 |---|---|
-| `workshop-entrance.jpg` | Contact section (customer entrance, 418-C door) |
+| `entrance.jpg` | Contact section (storefront entrance, 502A, lit Gill Auto Glass sign) |
+| `gill-logo-transparent.png` | Nav + footer brand logo (transparent, for dark backgrounds). **Not uploaded yet** — the text wordmark shows as fallback until this file is added. |
+| `gill-logo-navy.png` | Favicon + Open Graph image, and any logo on a light background |
 | `sgi-preferred-partner.png` | Hero trust-badge row (official SGI logo, shown as-is) |
+| `old/workshop-entrance.jpg` | Archived previous entrance photo (418-C door) — kept, not displayed |
 
 Available but not yet placed (say the word and they can be wired in):
 

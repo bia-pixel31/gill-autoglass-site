@@ -373,6 +373,23 @@ h3 { font-family: var(--font-accent); font-weight: 700; font-size: var(--text-h3
   color: var(--gold-500);
 }
 
+/* Brand lockup: owner logo image with the text wordmark as a fallback.
+   The image stays hidden until it actually loads (js/logo-fallback.js adds
+   .logo-ready); if the logo file is missing or fails, the text wordmark shows.
+   No inline handlers, so the page CSP needs no script 'unsafe-inline'. */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  line-height: 0;
+}
+.brand .site-logo { display: none; width: auto; }
+.brand.logo-ready .site-logo { display: block; }
+.brand.logo-ready .brand-fallback { display: none; }
+.site-nav .brand .site-logo { height: 44px; }   /* ~44px in the nav */
+.brand--footer { display: flex; margin-bottom: 0.5rem; }
+.brand--footer .site-logo { height: 56px; }      /* ~56px in the footer */
+
 .nav-links {
   display: none; /* mobile: hidden until toggled */
 }
@@ -1192,9 +1209,7 @@ h3 { font-family: var(--font-accent); font-weight: 700; font-size: var(--text-h3
 }
 .contact-photo img {
   width: 100%;
-  max-height: 340px;
-  object-fit: cover;
-  object-position: center 35%; /* keep the 418-C door lettering in frame */
+  height: auto;            /* show the full landscape entrance photo, uncropped */
   border: 1px solid var(--line-dark);
   border-radius: var(--radius);
   display: block;
